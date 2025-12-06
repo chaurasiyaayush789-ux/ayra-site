@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AYRA FLEX - Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">AF</div>
+      AYRA FLEX
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="add-member.html">Add Member</a>
+      <a href="members.html">Members</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+    <h1>Dashboard</h1>
+
+    <div class="stats">
+      <div class="stat-box">
+        <h3>Total Members</h3>
+        <p id="totalMembers">0</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>Active Plans</h3>
+        <p id="activePlans">0</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>Expiring This Week</h3>
+        <p id="expiring">0</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

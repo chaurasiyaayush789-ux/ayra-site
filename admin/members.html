@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Members • AYRA FLEX FITNESS</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">AF</div>
+      AYRA FLEX
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="add-member.html">Add Member</a>
+      <a href="members.html" class="active">Members</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <h1>Members</h1>
+
+    <div class="field">
+      <label>Search</label>
+      <input type="text" id="search" placeholder="Search by name or phone">
+    </div>
+
+    <div id="memberList" class="member-list"></div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

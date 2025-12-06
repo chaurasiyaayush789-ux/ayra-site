@@ -1,0 +1,308 @@
+/* =======================================================
+   AYRA FLEX FITNESS — ADMIN PANEL UI (Black + Red Theme)
+   ======================================================= */
+
+:root {
+  --bg: #050509;
+  --bg-soft: #0a0a0f;
+  --panel: #0f0f16;
+
+  --accent: #ef4444;
+  --accent-soft: rgba(239, 68, 68, 0.18);
+
+  --text: #f9fafb;
+  --muted: #9ca3af;
+
+  --radius: 14px;
+  --border: rgba(148, 163, 184, 0.4);
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: var(--panel);
+  border-right: 1px solid var(--border);
+  padding: 1rem;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 1rem;
+  letter-spacing: 0.14em;
+  margin-bottom: 1.5rem;
+}
+
+.brand-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: radial-gradient(circle, #f97373, #b91c1c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.sidebar-nav a {
+  padding: 0.6rem 0.8rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  border: 1px solid transparent;
+  transition: 0.25s ease;
+}
+
+.sidebar-nav a:hover {
+  color: #fff;
+  background: rgba(239, 68, 68, 0.18);
+}
+
+.sidebar-nav a.active {
+  border-color: var(--accent);
+  background: rgba(239, 68, 68, 0.22);
+  color: #fff;
+}
+
+/* MAIN LAYOUT */
+.main {
+  margin-left: 240px;
+  padding: 1.5rem 2rem;
+  width: calc(100% - 240px);
+}
+
+h1 {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  letter-spacing: 0.02em;
+}
+
+/* DASHBOARD CARDS */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.stat-box {
+  padding: 1.1rem;
+  border-radius: var(--radius);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 35px rgba(0,0,0,0.65);
+}
+
+.stat-box h3 {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.stat-box p {
+  font-size: 1.8rem;
+  margin-top: 0.4rem;
+  font-weight: 600;
+}
+
+/* ADD MEMBER FORM */
+.form {
+  max-width: 520px;
+  background: var(--panel);
+  padding: 1.3rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 35px rgba(0,0,0,0.65);
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.field label {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  background: #020617;
+  color: var(--text);
+  border: 1px solid var(--border);
+  outline: none;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.4);
+}
+
+/* BUTTONS */
+
+.btn {
+  padding: 0.7rem 1.3rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(120deg, #dc2626, #ef4444);
+  color: #fff;
+  box-shadow: 0 10px 35px rgba(127, 29, 29, 0.75);
+}
+
+.btn-primary:hover {
+  transform: scale(1.03);
+}
+
+.btn-danger {
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid var(--accent);
+  color: #fecaca;
+}
+
+.btn-danger:hover {
+  background: rgba(239, 68, 68, 0.35);
+}
+
+/* SUCCESS OR ERROR */
+.message {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
+.message.success {
+  color: #4ade80;
+}
+.message.error {
+  color: #f87171;
+}
+
+/* MEMBER LIST */
+.member-list {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 1rem;
+}
+
+.member-card {
+  padding: 1rem;
+  background: var(--panel);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.member-card:hover {
+  border-color: var(--accent);
+}
+
+.member-name {
+  font-weight: 600;
+}
+
+.member-meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  border: 1px solid;
+}
+
+.badge-active {
+  color: #4ade80;
+  border-color: #4ade80;
+  background: rgba(74, 222, 128, 0.2);
+}
+
+.badge-expired {
+  color: #fca5a5;
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.2);
+}
+
+/* PROFILE PAGE */
+.profile-card {
+  background: var(--panel);
+  padding: 1.4rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 35px rgba(0,0,0,0.65);
+  max-width: 650px;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.profile-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.profile-goal {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.6rem;
+}
+
+.profile-section {
+  margin-top: 1.1rem;
+}
+
+.profile-section h3 {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  color: var(--muted);
+}
+
+/* RESPONSIVE */
+@media(max-width: 760px){
+  .member-list {
+    grid-template-columns: 1fr;
+  }
+}

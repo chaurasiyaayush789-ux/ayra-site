@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plans · AYRA FLEX FITNESS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">AF</div>
+        <div class="brand-text">
+          <div class="brand-name">AYRA FLEX FITNESS</div>
+          <div class="brand-sub">GYM & TRAINING CLUB</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="plans.html" class="active">Plans</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin/index.html" class="nav-admin">Admin</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav-mobile" id="navMobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="plans.html">Plans</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin/index.html">Admin</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Membership Plans</h1>
+        <p>
+          All memberships include access to strength area, cardio section, locker
+          & basic workout guidance. Personal training is optional add-on.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container plans-grid">
+        <div class="plan-card">
+          <h3>Monthly</h3>
+          <p class="price">₹999</p>
+          <ul class="plan-list">
+            <li>Full gym access</li>
+            <li>Basic workout guidance</li>
+            <li>Best for trying out the facility</li>
+          </ul>
+        </div>
+
+        <div class="plan-card popular">
+          <div class="badge">Most Popular</div>
+          <h3>Quarterly</h3>
+          <p class="price">₹2499</p>
+          <ul class="plan-list">
+            <li>Full gym access</li>
+            <li>Customised workout split</li>
+            <li>Progress check every month</li>
+          </ul>
+        </div>
+
+        <div class="plan-card">
+          <h3>Half Yearly</h3>
+          <p class="price">₹4499</p>
+          <ul class="plan-list">
+            <li>Full gym access</li>
+            <li>Updated plan every 6 weeks</li>
+            <li>Ideal for long-term progress</li>
+          </ul>
+        </div>
+
+        <div class="plan-card">
+          <h3>Yearly</h3>
+          <p class="price">₹7999</p>
+          <ul class="plan-list">
+            <li>Best per-month value</li>
+            <li>Long-term commitment</li>
+            <li>Perfect for serious lifters</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container centered-cta">
+        <button class="btn-primary" onclick="goTo('contact.html')">
+          Talk to us about the right plan →
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span id="year"></span> AYRA FLEX FITNESS · All rights reserved.</p>
+      <p>
+        Built by
+        <a href="https://github.com/chaurasiyaayush789-ux" target="_blank">
+          @chaurasiyaayush789-ux
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

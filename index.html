@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AYRA FLEX FITNESS – Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- TOP NAV -->
+  <header class="site-header">
+    <div class="container nav-row">
+
+      <!-- BRAND AREA -->
+      <a href="index.html" class="brand">
+        <div class="brand-mark">AF</div>
+        <div class="brand-text">
+          <div class="brand-name">AYRA FLEX FITNESS</div>
+          <div class="brand-sub">GYM & TRAINING CLUB</div>
+        </div>
+      </a>
+
+      <!-- NAV LINKS -->
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="plans.html">Plans</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin/index.html" class="nav-admin">Admin</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+
+    <div class="nav-mobile" id="navMobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="plans.html">Plans</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin/index.html">Admin</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-left">
+          <p class="hero-tagline">No excuses. Just results.</p>
+
+          <h1>
+            Transform your physique <br />
+            at <span>AYRA FLEX FITNESS</span>
+          </h1>
+
+          <p class="hero-sub">
+            Hardcore training atmosphere with proper guidance, strength equipment,
+            cardio zone and personalised coaching – designed to build the best version of you.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn-primary" onclick="goTo('plans.html')">View Membership Plans</button>
+            <button class="btn-ghost" onclick="goTo('contact.html')">Book Free Trial</button>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <span class="hero-stat-number">250+</span>
+              <span class="hero-stat-label">Active Members</span>
+            </div>
+            <div>
+              <span class="hero-stat-number">120+</span>
+              <span class="hero-stat-label">Body Transformations</span>
+            </div>
+            <div>
+              <span class="hero-stat-number">5+</span>
+              <span class="hero-stat-label">Years Experience</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- HERO RIGHT BOX -->
+        <div class="hero-right" id="hero3d">
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <p class="session-title">Today's Featured Workout</p>
+              <p class="session-info">PUSH DAY · CHEST + TRICEPS</p>
+            </div>
+
+            <ul class="session-list">
+              <li><span>Barbell Bench Press</span><span>4 × 8–10</span></li>
+              <li><span>Incline Dumbbell Press</span><span>3 × 10–12</span></li>
+              <li><span>Cable Flyes</span><span>3 × 15</span></li>
+              <li><span>Tricep Rope Pushdown</span><span>4 × 12</span></li>
+            </ul>
+
+            <p class="hero-note">
+              Want a personalised plan? Ask at the front desk or contact a coach.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WHY SECTION -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why AYRA FLEX FITNESS?</h2>
+          <p>Not a selfie club, not a time-pass place. A serious environment for serious results.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="feature-box">
+            <h3>Hardcore Environment</h3>
+            <p>Heavy plates, dumbbells, squat racks — everything you need to grow strong.</p>
+          </div>
+
+          <div class="feature-box">
+            <h3>Guided Training</h3>
+            <p>Experienced trainers help improve form, avoid injuries, and progress safely.</p>
+          </div>
+
+          <div class="feature-box">
+            <h3>Real Transformations</h3>
+            <p>Documented changes using tracking, coaching, and progressive workouts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES PREVIEW -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <h2>What we offer</h2>
+          <p>Programs for beginners to powerlifters — something for every level.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="service-preview">
+            <h3>Muscle Building</h3>
+            <p>Gain lean mass and strength through structured training plans.</p>
+          </div>
+
+          <div class="service-preview">
+            <h3>Fat Loss & Conditioning</h3>
+            <p>Sustainable fat loss through balanced cardio & strength systems.</p>
+          </div>
+
+          <div class="service-preview">
+            <h3>Strength & Performance</h3>
+            <p>Focus on squat, bench, deadlift, and elite strength training.</p>
+          </div>
+        </div>
+
+        <div class="centered-cta">
+          <button class="btn-secondary" onclick="goTo('services.html')">View all services →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERSHIP PREVIEW -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Membership Options</h2>
+          <p>Flexible plans for students, professionals and serious lifters.</p>
+        </div>
+
+        <div class="plans-preview">
+
+          <div class="plan-card" data-plan onclick="goTo('plans.html')">
+            <h3>Monthly</h3>
+            <p class="price">₹999</p>
+            <p class="plan-info">Best to try the gym and get started.</p>
+          </div>
+
+          <div class="plan-card popular" data-plan onclick="goTo('plans.html')">
+            <div class="badge">Most Chosen</div>
+            <h3>Quarterly</h3>
+            <p class="price">₹2499</p>
+            <p class="plan-info">For people serious about consistent progress.</p>
+          </div>
+
+          <div class="plan-card" data-plan onclick="goTo('plans.html')">
+            <h3>Yearly</h3>
+            <p class="price">₹7999</p>
+            <p class="plan-info">Train all year with maximum savings.</p>
+          </div>
+
+        </div>
+
+        <div class="centered-cta">
+          <button class="btn-primary" onclick="goTo('plans.html')">See full pricing →</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section class="section section-dark">
+      <div class="container contact-teaser">
+        <div>
+          <h2>Ready to start?</h2>
+          <p>Drop your details — we'll contact you within 24 hours to book your free trial.</p>
+        </div>
+
+        <button class="btn-primary" onclick="goTo('contact.html')">Book Your Trial</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span id="year"></span> AYRA FLEX FITNESS · All rights reserved.</p>
+
+      <p>
+        Built by
+        <a href="https://github.com/chaurasiyaayush789-ux" target="_blank">
+          @chaurasiyaayush789-ux
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

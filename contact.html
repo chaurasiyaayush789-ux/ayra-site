@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact · AYRA FLEX FITNESS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">AF</div>
+        <div class="brand-text">
+          <div class="brand-name">AYRA FLEX FITNESS</div>
+          <div class="brand-sub">GYM & TRAINING CLUB</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="plans.html">Plans</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="admin/index.html" class="nav-admin">Admin</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav-mobile" id="navMobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="plans.html">Plans</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin/index.html">Admin</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact & Trial Booking</h1>
+        <p>
+          Fill the form or reach us on WhatsApp / email. We’ll help you pick the
+          right plan based on your goals.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="contact-info-block">
+          <h2>Gym details</h2>
+          <p>Mon – Sat · 6:00 AM to 10:00 PM</p>
+          <p>Sunday · 8:00 AM to 12:00 PM</p>
+
+          <div class="info-line">
+            <strong>WhatsApp:</strong>
+            <a href="https://wa.me/918767378026" target="_blank">
+              +91 87673 78026
+            </a>
+          </div>
+
+          <div class="info-line">
+            <strong>Email:</strong>
+            <a href="mailto:ayraassistantai@gmail.com">
+              ayraassistantai@gmail.com
+            </a>
+          </div>
+
+          <div class="info-line">
+            <strong>Location:</strong>
+            <span>Your City, India</span>
+          </div>
+        </div>
+
+        <form
+          id="contactForm"
+          class="contact-form"
+          onsubmit="handleContactForm(event)"
+        >
+          <div class="field">
+            <label>Name</label>
+            <input type="text" id="cName" required />
+          </div>
+          <div class="field">
+            <label>Phone / WhatsApp</label>
+            <input type="tel" id="cPhone" required />
+          </div>
+          <div class="field">
+            <label>Goal</label>
+            <select id="cGoal" required>
+              <option value="">Select your goal</option>
+              <option>Muscle Gain</option>
+              <option>Fat Loss</option>
+              <option>Strength</option>
+              <option>General Fitness</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Message</label>
+            <textarea id="cMsg" placeholder="Tell us about your current level, injuries, etc."></textarea>
+          </div>
+
+          <p class="form-status" id="contactStatus"></p>
+
+          <button class="btn-primary" type="submit" id="contactBtn">
+            Send Enquiry
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span id="year"></span> AYRA FLEX FITNESS · All rights reserved.</p>
+      <p>
+        Built by
+        <a href="https://github.com/chaurasiyaayush789-ux" target="_blank">
+          @chaurasiyaayush789-ux
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

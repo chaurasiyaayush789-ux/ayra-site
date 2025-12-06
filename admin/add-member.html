@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Member • AYRA FLEX FITNESS</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">AF</div>
+      AYRA FLEX
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="add-member.html" class="active">Add Member</a>
+      <a href="members.html">Members</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <h1>Add New Member</h1>
+
+    <form id="addMemberForm" class="form">
+
+      <div class="field">
+        <label>Name</label>
+        <input type="text" name="name" required>
+      </div>
+
+      <div class="field">
+        <label>Phone</label>
+        <input type="tel" name="phone" required>
+      </div>
+
+      <div class="field">
+        <label>Goal</label>
+        <select name="goal" required>
+          <option value="">Select goal</option>
+          <option>Muscle Gain</option>
+          <option>Fat Loss</option>
+          <option>Strength</option>
+          <option>General Fitness</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Plan</label>
+        <select name="plan" required>
+          <option value="">Select plan</option>
+          <option>1 Month</option>
+          <option>3 Months</option>
+          <option>6 Months</option>
+          <option>12 Months</option>
+        </select>
+      </div>
+      <div class="field">
+  <label>Email</label>
+  <input type="email" name="email" required>
+</div>
+
+<div class="field">
+  <label>Amount Paid (₹)</label>
+  <input type="number" name="amount" required>
+</div>
+
+<div class="field">
+  <label>Payment Status</label>
+  <select name="paymentStatus" required>
+    <option>Paid</option>
+    <option>Pending</option>
+  </select>
+</div>
+
+      <p id="msg" class="message"></p>
+
+      <button class="btn btn-primary">Add Member</button>
+    </form>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
